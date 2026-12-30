@@ -1,0 +1,8 @@
+export const products = [
+  { id: "1", name: "Orbit Desk Lamp", category: "Home", price: 89, color: "Sand", description: "A sculptural task lamp with warm, dimmable light.", image: "https://images.unsplash.com/photo-1507473885765-e6ed057f782c?auto=format&fit=crop&w=900&q=80", featured: true },
+  { id: "2", name: "Form Ceramic Set", category: "Home", price: 68, color: "Chalk", description: "Four hand-finished cups for slow mornings.", image: "https://images.unsplash.com/photo-1514228742587-6b1558fcca3d?auto=format&fit=crop&w=900&q=80", featured: true },
+  { id: "3", name: "Field Daypack", category: "Carry", price: 124, color: "Olive", description: "A compact everyday carry with room for the essentials.", image: "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?auto=format&fit=crop&w=900&q=80", featured: true },
+  { id: "4", name: "Contour Side Table", category: "Furniture", price: 210, color: "Walnut", description: "A solid oak table shaped for small spaces.", image: "https://images.unsplash.com/photo-1533090481720-856c6e3c1fdc?auto=format&fit=crop&w=900&q=80", featured: false },
+  { id: "5", name: "Still Glass Bottle", category: "Home", price: 42, color: "Smoke", description: "A weighted glass bottle for desk or bedside.", image: "https://images.unsplash.com/photo-1602143407151-7111542de6e8?auto=format&fit=crop&w=900&q=80", featured: false },
+  { id: "6", name: "Weekender Tote", category: "Carry", price: 148, color: "Cobalt", description: "A roomy carryall cut from durable recycled canvas.", image: "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?auto=format&fit=crop&w=900&q=80", featured: false }
+];
