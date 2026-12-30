@@ -2,6 +2,10 @@
 
 A full-stack e-commerce capstone built with React, Vite, React Router, Express, and PostgreSQL.
 
+## Live demo
+
+[View the hosted Northstar Market on Render](https://full-stack-deployment-project-dab7.onrender.com/)
+
 ## Run locally
 
 ```bash
